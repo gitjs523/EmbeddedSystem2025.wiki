@@ -159,12 +159,41 @@ while True:
 
 https://github.com/user-attachments/assets/ab559843-21c7-4567-8f8e-0501cfdf2284
 
+## LED 실습 3: Pull-down 저항 예시
+
+* 연결 구조
+
+<img width="468" height="632" alt="image" src="https://github.com/user-attachments/assets/10283e4a-004e-45c2-8d9f-1ccd07059622" />
 
 
+![KakaoTalk_20250928_232917491](https://github.com/user-attachments/assets/bb62c831-266e-4fe1-9672-08d8e506ed09)
 
 
+> 사용한 코드
+```
+from gpiozero import LED 
+from gpiozero import Button
+from time import sleep
 
+led = LED(21) 
+switch = Button(20) 
+pulldown = LED(16) 
 
+while True:
+    pulldown.off()
+    sleep(0.5)
+
+    if switch.is_pressed:
+        led.off()
+        print("switch : off")
+    else:
+        led.on()
+        print("switch : on")
+```
+
+### 실습 결과
+
+https://github.com/user-attachments/assets/dc5bb899-3ab0-4d66-ae03-4cb3177a75cc
 
 
 

@@ -81,9 +81,47 @@
 
 
 # 3. 실습
-## 
+## LED 실습 1: GPIO 라이브러리 사용
+* 실습 전: 파이썬3 최신 버전이 설치되어있는지 확인한다.
+
+<img width="610" height="434" alt="image" src="https://github.com/user-attachments/assets/494cc6c8-bc23-4699-944a-eb5a46cc0fa4" />
 
 
+* 아래 이미지에 Thonny를 이용한다.
+
+<img width="491" height="410" alt="image" src="https://github.com/user-attachments/assets/5a7d300f-d2fa-4185-ae16-b52a6cf0dcdd" />
+
+* 연결 구조
+
+<img width="414" height="319" alt="image" src="https://github.com/user-attachments/assets/05b8d6a4-849e-41b6-871f-3f0d81b3e235" />
+
+
+![KakaoTalk_20250928_220627296](https://github.com/user-attachments/assets/f5e121bd-15f6-4c3a-a027-97b46be1fbe3)
+
+
+> 사용한 코드
+```
+from gpiozero import LED
+
+led = LED(12)
+
+while True:
+   number_input = int(input("Enter 0 or 1: "))
+   if number_input ==1:
+       led.on()
+       print('P1 on -> led1 on')
+   elif number_input == 0:
+       led.off()
+       print('P1 off -> led1 off')
+```
+
+<img width="1047" height="692" alt="image" src="https://github.com/user-attachments/assets/d1d60514-05c7-422e-bcfb-2ed2f41c2d10" />
+
+
+### 실습 결과
+
+
+https://github.com/user-attachments/assets/0db263bf-ab85-49b0-97d5-8dca15e27626
 
 
 

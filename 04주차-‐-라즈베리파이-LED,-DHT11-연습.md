@@ -196,6 +196,28 @@ while True:
 https://github.com/user-attachments/assets/dc5bb899-3ab0-4d66-ae03-4cb3177a75cc
 
 
+## DHT11 실습
+
+* DHT11 디지털 온습도 센서를 이용하는 실습
+
+* 연결 구조
+
+![KakaoTalk_20250928_234913615](https://github.com/user-attachments/assets/9d897119-dba8-440b-b4f7-2cf67b8becc4)
+
+### 실습 과정
+
+<img width="595" height="209" alt="image" src="https://github.com/user-attachments/assets/d38e90fa-ef79-4cc8-a0b9-77876d0eaf17" />
+
+1. 'sudo apt-get update' 와 'sudo apt-get upgrade'로 운영체제 업그레이드
+
+2.
+
+3.
+
+4.
+
+5.
+
 
 
 

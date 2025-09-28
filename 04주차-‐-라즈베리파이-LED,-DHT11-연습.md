@@ -120,15 +120,44 @@ while True:
 
 ### 실습 결과
 
-
 https://github.com/user-attachments/assets/0db263bf-ab85-49b0-97d5-8dca15e27626
 
+* LED 불빛이 출력 되긴 했으나 약하게 출력 되었다.
+
+## LED 실습 2: Pull-up 저항 예시
+
+* 연결 구조
+
+<img width="453" height="615" alt="image" src="https://github.com/user-attachments/assets/52db5eec-dfba-4429-b06d-82dcfa43d0ad" />
+
+![KakaoTalk_20250928_231421254](https://github.com/user-attachments/assets/28103ba3-30c7-45ba-905a-8c2f3a5e938a)
 
 
+> 사용한 코드
+```
+from gpiozero import LED
+from gpiozero import Button
+from time import sleep
 
+led = LED(21)
+switch = Button(20)
+pullup = LED(16)
 
+while True:
+    pullup.on()
+    sleep(0.5)
+    
+    if switch.is_pressed:
+        led.on()
+        print("switch: on")
+    else:
+        led.off()
+        print("switch: off")
+```
 
+### 실습 결과
 
+https://github.com/user-attachments/assets/ab559843-21c7-4567-8f8e-0501cfdf2284
 
 
 

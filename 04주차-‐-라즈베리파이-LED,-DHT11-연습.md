@@ -209,10 +209,35 @@ https://github.com/user-attachments/assets/dc5bb899-3ab0-4d66-ae03-4cb3177a75cc
 <img width="595" height="209" alt="image" src="https://github.com/user-attachments/assets/d38e90fa-ef79-4cc8-a0b9-77876d0eaf17" />
 
 1. 'sudo apt-get update' 와 'sudo apt-get upgrade'로 운영체제 업그레이드
+```
+git clone https://github.com/adafruit/Adafruit_Python_DHT.git
+```
+
+<img width="650" height="99" alt="image" src="https://github.com/user-attachments/assets/d9eece20-738a-4979-982e-0a176855ad92" />
+
+2. 'git clone https://github.com/adafruit/Adafruit_Python_DHT.git'으로 라이브러리 설치
+
+<img width="332" height="43" alt="image" src="https://github.com/user-attachments/assets/c6694656-486b-4b1b-ab8a-6600840f7197" />
+
+3. 'ls' 입력 후 'cd Adafruit_Python_DHT' 입력
+
+<img width="612" height="281" alt="image" src="https://github.com/user-attachments/assets/e41ac272-2f4c-434a-962c-b7fa356a2320" />
+
+4. 'sudo python setup.py install' 명령어 실행. 명령어 실행이 안될 경우 'sudo python setup.py install --force-pi'로 실행
+
+
+5. 홈으로 이동해서 'sudo apt-get install -y libgpiod-dev' 명령어로 libgpiod 설치
+
+
+6. 'git clone https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git' 입력
+
+7. 'python3 -m venv ~/dht11_env' 입력하여 가상 환경 생성
 
 
 
+<img width="606" height="46" alt="image" src="https://github.com/user-attachments/assets/cbe254ec-fae0-4ae7-be3e-8f0d63aee2b4" />
 
+6. 'cd Adafruit_Python_DHT/examples' 입력한 후 'sudo nano dht11.py' 입력
 
 
 

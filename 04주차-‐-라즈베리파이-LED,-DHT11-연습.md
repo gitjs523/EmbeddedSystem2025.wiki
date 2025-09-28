@@ -210,13 +210,6 @@ https://github.com/user-attachments/assets/dc5bb899-3ab0-4d66-ae03-4cb3177a75cc
 
 1. 'sudo apt-get update' 와 'sudo apt-get upgrade'로 운영체제 업그레이드
 
-2.
-
-3.
-
-4.
-
-5.
 
 
 

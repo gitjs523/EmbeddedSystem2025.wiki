@@ -36,9 +36,16 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 
 <img width="610" height="594" alt="image" src="https://github.com/user-attachments/assets/d504620e-e080-4abc-af73-962ec1069cec" />
 
+<img width="611" height="962" alt="image" src="https://github.com/user-attachments/assets/dfd23a7d-79a0-44ff-a11c-86d7cbdd401a" />
+
+
 3. 복사했던 명령어를 RealVNC Viewer에 접속하여 터미널에 입력(이후에 질문 두 개가 나오는데 둘 다 'y' 입력)
 
 4. (선택 사항) ```sudo systemctl enable nodered.service```를 입력하면 다음 부팅부터 Node-RED가 자동으로 시작됨.
+
+<img width="513" height="433" alt="image" src="https://github.com/user-attachments/assets/d98c6842-1f3c-4c1f-9c97-1fa708ce9b77" />
+
+* Node-RED가 설치된 모습
 
 5.
 

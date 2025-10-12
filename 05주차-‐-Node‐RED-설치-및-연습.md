@@ -2,20 +2,76 @@
 ## (1) Node-RED란?
 Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경으로 주로 사물인터넷(IoT) 장치나 API, 온라인 서비스 등을 연결하는 데 사용되는 시각적 프로그래밍 도구이다. 
 ## (2) Node-RED의 특징
-1. 시각적 프로그래밍
+1. **시각적 프로그래밍**
     1. 노드(Node)블록과 와이어를 드래그로 연결하여 프로그램을 만든다.
     2. 명령어를 입력할 필요 없이 시각적인 흐름을 통해 논리를 구현한다. 
-2. 플로우 기반 프로그래밍(Flow-Based Programming)
+2. **플로우 기반 프로그래밍(Flow-Based Programming)**
     1. 데이터 메시지가 노드를 통해 전달되면서 처리된다.
-3. 로우 코드 개발
+3. **로우 코드 개발**
     1. 최소한의 코딩으로 복잡한 애플리케이션을 빠르게 개발할 수 있다.
     2. 전문적인 프로그래밍 지식이 없어도 간단한 모니터링 및 제어 대시 보드를 구축할 수 있다.
-4. 웹 기반 편집기
+4. **웹 기반 UI(사용자 인터페이스)**
     1. 웹 브라우저를 통해 개발 환경에 접속하여 언제 어디서든 쉽게 편집하고 수정할 수 있다.
     2. UI를 통해 모바일에서 접근하고 제어할 수 있다.
-5. 높은 확장성
+5. **높은 확장성**
     1. 기본적으로 다양한 노드가 제공되고 이외에도 다른 기능이나 노드가 필요하면 추가로 설치하여 사용할 수 있다. 
     2. 다양한 하드웨어 장치, API, 온라인 서비스를 연결할 수 있다.
-6. Node.js 기반
-    1. 런타임은 Node.js 위에서 실행되어 클라우드부터 라즈베리파이 같은 경량 하드웨어까지 다양한 환경에서 실행 가능합니다.
+6. **Node.js 기반**
+    1. 런타임이 Node.js에서 실행된다. 
+    2. 클라우드부터 라즈베리파이 같은 경량 하드웨어까지 다양한 환경에서 실행할 수 있다.
 
+# 2. 라즈베리파이에 Node-RED 설치
+### 설치 과정
+
+<img width="1312" height="831" alt="image" src="https://github.com/user-attachments/assets/5a9c7611-1251-4466-92f5-3e2fb750e08b" />
+
+<img width="1154" height="698" alt="image" src="https://github.com/user-attachments/assets/b6cd7b13-587a-4943-8145-11f0916ef3be" />
+
+1. Node-RED 사이트(공식 사이트 주소: https://nodered.org/) 접속하여 'Get Started'를 누르고 'On a device' 목록에 있는 'Raspberry Pi' 클릭
+
+<img width="1283" height="660" alt="image" src="https://github.com/user-attachments/assets/738d43bd-d730-49cb-8945-d677757a9fae" />
+
+2. 해당 Node-RED 설치 페이지에서 설치 명령어를 복사(페이지 주소: https://nodered.org/docs/getting-started/raspberrypi)
+    * 설치 명령어: ```bash <(curl -sL https://github.com/node-red/linux-installers/releases/latest/download/update-nodejs-and-nodered-deb)```
+
+<img width="610" height="594" alt="image" src="https://github.com/user-attachments/assets/d504620e-e080-4abc-af73-962ec1069cec" />
+
+3. 복사했던 명령어를 RealVNC Viewer에 접속하여 터미널에 입력(이후에 질문 두 개가 나오는데 둘 다 'y' 입력)
+
+4. (선택 사항) ```sudo systemctl enable nodered.service```를 입력하면 다음 부팅부터 Node-RED가 자동으로 시작됨.
+
+5.
+
+
+
+# 3. Node-RED 실습
+## (1) 과제 1: 웹 API를 활용한 실시간 날씨 정보 표시기
+
+
+
+
+
+
+
+
+
+## (2) 2. 과제 2: 사용자 지정 타이머 및 카운트다운 알림 시스템
+
+
+
+
+
+
+
+
+
+
+## (3) 3. 과제 3: 텍스트 문장 자동 대문자 변환 및 문자열 필터링
+
+
+
+# 오류: 실습 진행 상황
+* 라즈베리파이에 Node-RED 설치 과정 중 설치 명령어 ```bash <(curl -sL https://github.com/node-red/linux-installers/releases/latest/download/update-nodejs-and-nodered-deb)```를 임력 후 아래와 같은 상황이 발생하였고 아직 해결되지 않아 실습 진행이 막힘.
+
+
+<img width="763" height="437" alt="image" src="https://github.com/user-attachments/assets/bd63ddca-bda5-4592-b133-c538fe342d14" />

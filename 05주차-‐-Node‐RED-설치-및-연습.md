@@ -47,7 +47,26 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 
 * Node-RED가 설치된 모습
 
-5.
+### Node-RED 시작하기
+
+* Node-RED를 수동으로 시작, 중지, 재시작 시키는 명령어
+    * 시작: ```node-red-start```
+    * 중지: ```node-red-stop```
+    * 재시작: ```node-red-restart```
+> * ```node-red-start```를 입력하면 Node-RED가 시작되며 웹 브라우저에 접속할 수 있는 주소를 얻어 Node-RED 편집기 웹 브라우저에 접속할 수 있게 된다.
+> * ```node-red-stop```를 입력하면 Node-RED가 중지되며 얻은 주소로 웹 브라우저에 접속할 수 없다.
+> * ```node-red-restart```를 입력하면 Node-RED가 다시 시작되며 ```node-red-start```를 입력해서 얻었던 주소로 다시 웹 브라우저에 접속할 수 있다.
+
+1. 라즈베리파이 터미널에 '''node-red-start''' 입력
+
+<img width="608" height="437" alt="image" src="https://github.com/user-attachments/assets/6a5ff99b-2e7c-4686-b791-c9ab6c6da75f" />
+
+
+2. 입력 시 나오는 주소를 이용하여 웹 페이지 접속
+
+<img width="1720" height="1007" alt="image" src="https://github.com/user-attachments/assets/3762d7e4-0c72-4578-9416-752dfd6aef8c" />
+
+> 웹 페이지에 접속하여 Node-RED 실습을 할 수 있는 상태가 된다.
 
 
 

@@ -104,8 +104,3 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 
 
 
-# 오류: 실습 진행 상황
-* 라즈베리파이에 Node-RED 설치 과정 중 설치 명령어 ```bash <(curl -sL https://github.com/node-red/linux-installers/releases/latest/download/update-nodejs-and-nodered-deb)```를 임력 후 아래와 같은 상황이 발생하였고 아직 해결되지 않아 실습 진행이 막힘.
-
-
-<img width="763" height="437" alt="image" src="https://github.com/user-attachments/assets/bd63ddca-bda5-4592-b133-c538fe342d14" />

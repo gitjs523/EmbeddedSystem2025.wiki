@@ -76,11 +76,27 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 
 * 라즈베리파이 메뉴에서 설치된 'Node-RED'를 클릭하면 터미널에 ```node-red-start```를 입력하지 않고도 바로 Node-RED를 실행할 수 있다.
 
+### 대시보드 (Dashboard) 설치
+
+1. 우측 상단 메뉴에서 팔레트 관리 클릭
+
+<img width="651" height="638" alt="image" src="https://github.com/user-attachments/assets/383294b7-0d12-4669-89a8-eaa96d6658a8" />
+
+2. 노드 설치 탭에서 'node-red-dashboard' 검색하여 대시보드 노드를 설치
+
+<img width="772" height="740" alt="image" src="https://github.com/user-attachments/assets/7cd57b9e-8d55-4746-b070-cab5b928cecd" />
+
+* 대시보드가 설치된 모습
+
+<img width="174" height="535" alt="image" src="https://github.com/user-attachments/assets/0da6516e-1ffc-4b80-8be1-9731f4a7af0a" />
 
 
 
-# 3. Node-RED 실습
-## 기본 실습 1: Hello World 출력
+
+
+# 3. Node-RED 기본 실습과 실습 과제
+## 기본 실습 
+### 1. Hello World 출력
 
 * 본 실습에 들어가기에 앞서 진행하는 기본 연습
 
@@ -111,7 +127,7 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 
 
 
-## 기본 실습 2: 함수 노드 활용하여 간단한 데이터 처리
+### 2. 함수 노드 활용하여 간단한 데이터 처리
 
 1. 팔레트에서 inject 노드 - function 노드 - debug 노드 연결
 
@@ -131,10 +147,6 @@ return msg;
 3. 배포 및 확인
 
 <img width="1515" height="748" alt="image" src="https://github.com/user-attachments/assets/421a858c-9407-41b8-b58c-3f1308b2257e" />
-
-
-
-## 실습 과제 3: 대시보드 (Dashboard) 예제: 버튼으로 LED 상태 시뮬레이션
 
 
 

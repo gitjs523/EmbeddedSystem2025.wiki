@@ -83,29 +83,30 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 ## 기본 실습: Hello World 출력
 * 본 실습에 들어가기에 앞서 진행하는 기본 연습
 
-<img width="1371" height="794" alt="image" src="https://github.com/user-attachments/assets/b3d49877-d5d5-41b8-a356-204b8bf2bee2" />
-
 1. 팔레트에서 inject 노드, function 노드, debug 노드를 드래그 해서 중앙 편집 영역에 놓기
 
-<img width="1021" height="379" alt="image" src="https://github.com/user-attachments/assets/aa09a209-95d7-444b-be72-c838573cfbb8" />
+<img width="1371" height="794" alt="image" src="https://github.com/user-attachments/assets/b3d49877-d5d5-41b8-a356-204b8bf2bee2" />
 
 2. 마우스로 드래그하여 노드들을 연결
 
-<img width="708" height="735" alt="image" src="https://github.com/user-attachments/assets/9502f2e0-9730-485d-bc41-e9f14c78d2c4" />
+<img width="1021" height="379" alt="image" src="https://github.com/user-attachments/assets/aa09a209-95d7-444b-be72-c838573cfbb8" />
 
 3. function 노드를 더블 클릭하여 설정창을 열고 "Hello, World!" 메시지를 출력하는 코드를 입력
+
+<img width="708" height="735" alt="image" src="https://github.com/user-attachments/assets/9502f2e0-9730-485d-bc41-e9f14c78d2c4" />
+
+4. inject 노드의 기본 설정에서 topic 삭제 후 타입을 문자열 string으로 변경
 
 <img width="631" height="334" alt="image" src="https://github.com/user-attachments/assets/8ea19b82-080b-402e-9820-68cb439eb71f" />
 
 <img width="631" height="296" alt="image" src="https://github.com/user-attachments/assets/f17ac75c-9caa-4b6f-ae95-09b5cde8de95" />
 
-4. inject 노드의 기본 설정에서 topic 삭제 후 타입을 문자열 string으로 변경
-
 5. '배포하기' 버튼을 눌러 플로우를 배포
+
+6. inject 노드 왼쪽에 있는 버튼을 눌러 메시지가 디버그 출력되는지 확인
 
 <img width="1718" height="1011" alt="image" src="https://github.com/user-attachments/assets/20fd416c-4158-46b9-a058-1586b5c460b6" />
 
-6. inject 노드 왼쪽에 있는 버튼을 눌러 메시지가 디버그 출력되는지 확인
 
 
 ## (1) 과제 1: 웹 API를 활용한 실시간 날씨 정보 표시기

@@ -80,7 +80,8 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 
 
 # 3. Node-RED 실습
-## 기본 실습: Hello World 출력
+## 기본 실습 1: Hello World 출력
+
 * 본 실습에 들어가기에 앞서 진행하는 기본 연습
 
 1. 팔레트에서 inject 노드, function 노드, debug 노드를 드래그 해서 중앙 편집 영역에 놓기
@@ -96,7 +97,7 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 <img width="708" height="735" alt="image" src="https://github.com/user-attachments/assets/9502f2e0-9730-485d-bc41-e9f14c78d2c4" />
 
 4. inject 노드의 기본 설정에서 topic 삭제 후 타입을 문자열 string으로 변경
-
+ 
 <img width="631" height="334" alt="image" src="https://github.com/user-attachments/assets/8ea19b82-080b-402e-9820-68cb439eb71f" />
 
 <img width="631" height="296" alt="image" src="https://github.com/user-attachments/assets/f17ac75c-9caa-4b6f-ae95-09b5cde8de95" />
@@ -109,7 +110,52 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 
 
 
-## (1) 과제 1: 웹 API를 활용한 실시간 날씨 정보 표시기
+
+## 기본 실습 2: 함수 노드 활용하여 간단한 데이터 처리
+
+1. 팔레트에서 inject 노드 - function 노드 - debug 노드 연결
+
+<img width="831" height="220" alt="image" src="https://github.com/user-attachments/assets/d5d85056-2cbb-4650-a71d-c538a4b59b88" />
+
+2. Function 노드 설정에서 JavaScript 코드를 작성하여 현재 시간을 읽기 쉬운 형태로 변환
+
+<img width="700" height="470" alt="image" src="https://github.com/user-attachments/assets/083e3a96-d141-4237-bec1-b7eabc8c18d3" />
+
+> 입력한 코드
+```
+var now = new Date(msg.payload);
+msg.payload = "현재 시간: " + now.toLocaleTimeString();
+return msg;
+```
+
+3. 배포 및 확인
+
+<img width="1515" height="748" alt="image" src="https://github.com/user-attachments/assets/421a858c-9407-41b8-b58c-3f1308b2257e" />
+
+
+
+## 실습 과제 3: 대시보드 (Dashboard) 예제: 버튼으로 LED 상태 시뮬레이션
+
+
+
+
+
+## 과제 1: 웹 API를 활용한 실시간 날씨 정보 표시기
+* 도시 이름을 입력하면 Node-RED가 외부 날씨 API에서 데이터를 가져와 가공하여 대시 보드에 현재 날씨 상태(온도, 습도)를 출력하는 과제.
+* OpenWeatherMap에 회원 가입하여 나의 api key를 받아 와야 함.
+
+<img width="1696" height="706" alt="image" src="https://github.com/user-attachments/assets/5d4b390e-0a84-4145-a860-170f5f0a3101" />
+
+* 
+
+
+
+
+
+
+
+
+## 과제 2: 사용자 지정 타이머 및 카운트다운 알림 시스템
 
 
 
@@ -119,18 +165,8 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 
 
 
-## (2) 과제 2: 사용자 지정 타이머 및 카운트다운 알림 시스템
 
-
-
-
-
-
-
-
-
-
-## (3) 과제 3: 텍스트 문장 자동 대문자 변환 및 문자열 필터링
+## 과제 3: 텍스트 문장 자동 대문자 변환 및 문자열 필터링
 
 
 

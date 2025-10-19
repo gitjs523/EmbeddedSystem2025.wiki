@@ -319,8 +319,16 @@ return msg;
 
 https://github.com/user-attachments/assets/ef07c970-58f7-4421-ac63-e32b6fcab7ef
 
+https://github.com/user-attachments/assets/aaafd203-98a3-4868-8401-8d183747dd99
+
+
 * 타이머 작동 시 디버그 창
 
+    <img width="334" height="824" alt="image" src="https://github.com/user-attachments/assets/5987c159-4cfa-4c08-9974-3ff2f02543cb" />
+
+    * 웹사이트에서 시간을 설정할 때마다 디버그 창에 출력. 
+    * 설정된 시간이 0일시 "타이머 시간을 설정해주십시오."라는 경고문 출력.
+    * 웹사이트에서 타이머 종료 알림이 올 때 디버그 창에서도 알림 메시지 출력.
 
 
 ## 과제 3: 텍스트 문장 자동 대문자 변환 및 문자열 필터링

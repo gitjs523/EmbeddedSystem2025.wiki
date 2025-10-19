@@ -168,44 +168,55 @@ return msg;
 
 <img width="1127" height="198" alt="image" src="https://github.com/user-attachments/assets/a8f1dceb-9207-4c70-ad06-0c0c907a8c20" />
 
-3. 'API URL' 노드(function 노드) 설정('https://openweathermap.org/current'을 통해 URl 만들기)
+3. '도시 이름' 노드(inject 노드)에 도시 이름으로 Seoul 입력
 
-<img width="919" height="654" alt="image" src="https://github.com/user-attachments/assets/1ceb7c3b-d7d3-4883-aae0-e91d3cbef9a1" />
+<img width="617" height="401" alt="image" src="https://github.com/user-attachments/assets/4ecee2d3-5d6d-424b-8467-75979962f429" />
+
+4. 'API URL' 노드(function 노드) 설정('https://openweathermap.org/current'을 통해 URl 만들기)
+
+<img width="696" height="701" alt="image" src="https://github.com/user-attachments/assets/103a7437-a2a7-4b63-97fc-db5b88c54d0c" />
 
 > 입력한 코드
 ```
 const API_KEY = 'MY_API_KEY';   // 사용자의 API 키를 입력
 
-const city = msg.payload;   // 입력받은 도시 이름 가져오기
+const city = msg.payload;   // 입력 받은 도시 이름 가져오기
 
-// OpenWeatherMap API URL을 만들기
-// 'units=metric': 섭씨온도, 'lang=kr': 한국어 설명
-msg.url = 'https://api.openweathermap.org/data/2.5/weather?q=${city}&amp;appid=${API_KEY}&amp;units=metric&amp;lang=kr';
+// OpenWeatherMap API URL 만들기
+// 'units=metric': 섭씨 온도, 'lang=kr': 한국어 설명
+msg.url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}&units=metric&lang=kr`;
 
 return msg;
 ```
+    * 정보를 얻고자 하는 도시는 서울이므로 '${city'}에 'Seoul' 입력, '${API_KEY}'에는 사용자의 API 키 입력.
+    * 주의: msg.url에 api url을 입력할 때 따옴표('')가 아닌 백틱(``)을 사용해야 함.
 
-4. '날씨 데이터 호출' 노드(http request 노드) 설정
+5. '날씨 데이터 호출' 노드(http request 노드) 설정
 
-    <img width="559" height="719" alt="image" src="https://github.com/user-attachments/assets/ae4f4dd7-2a71-4481-829b-b72dedf05d79" />
+    <img width="559" height="747" alt="image" src="https://github.com/user-attachments/assets/6a4d4789-019a-4d73-acbf-7726d6ffeb0c" />
 
     * 'https://api.openweathermap.org/data/2.5/weather?q=${city}&amp;appid=${API_KEY}&amp;units=metric&amp;lang=kr'에 'Seoul'과 'api 키'를 입력
     * 출력 형식은 'JSON 오브젝트'
 
-5. '데이터 추출' 노드(function 노드) 설정
+6. '데이터 추출' 노드(function 노드) 설정
 
-<img width="920" height="453" alt="image" src="https://github.com/user-attachments/assets/671f74c6-587c-4720-859a-0fc9eedd339e" />
+<img width="694" height="718" alt="image" src="https://github.com/user-attachments/assets/eccd2490-eb93-4f16-b1bc-3689e9847167" />
    
 > 입력한 코드
 ```
 let data = msg.payload;
 
-msg.payload = "현재 온도: " + data.main.temp + " °C, 습도: " + data.main.humidity + " %";
+// API 응답에 오류가 있는 경우 대비
+if (!data.main) {
+    msg.payload = "데이터를 불러올 수 없습니다. 도시 이름을 확인하세요.";
+    return msg;
+}
 
+msg.payload = `현재 ${data.name}의 날씨: ${data.weather[0].description}, 온도: ${data.main.temp}°C, 습도: ${data.main.humidity}%`;
 return msg;
 ```
 
-6. text 노드 설정
+7. text 노드 설정
 
     <img width="539" height="672" alt="image" src="https://github.com/user-attachments/assets/653b7efb-01bf-4a24-a0a9-7605f59df34a" />
 

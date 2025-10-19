@@ -157,12 +157,34 @@ return msg;
 * OpenWeatherMap에 회원 가입하여 나의 api key를 받아 와야 함.
 * 사용 노드: inject 노드, ui_text 노드(또는 ui_template 노드), http request 노드, function 노드
 
-<img width="1696" height="706" alt="image" src="https://github.com/user-attachments/assets/5d4b390e-0a84-4145-a860-170f5f0a3101" />
+1. OpenWeatherMap 회원 가입한 후 홈페이지에서 'My API Keys'에 들어가 나의 api key를 받기
 
-* 
+<img width="1688" height="815" alt="image" src="https://github.com/user-attachments/assets/d5b9148c-4256-4576-9863-6778ae006c5c" />
 
+2. inject - function - http request - function - ui_text 순서로 노드를 연결
 
+<img width="1087" height="181" alt="image" src="https://github.com/user-attachments/assets/6bf08fbf-1d54-437d-b780-604fda8db6cf" />
 
+<img width="1127" height="198" alt="image" src="https://github.com/user-attachments/assets/a8f1dceb-9207-4c70-ad06-0c0c907a8c20" />
+
+3. 첫 번째 function 노드 'API URL' 노드 설정('https://openweathermap.org/current'을 통해 URl 만들기)
+
+<img width="919" height="654" alt="image" src="https://github.com/user-attachments/assets/1ceb7c3b-d7d3-4883-aae0-e91d3cbef9a1" />
+
+> 입력한 코드
+```
+const API_KEY = 'MY_API_KEY';   // 사용자의 API 키를 입력
+
+const city = msg.payload;   // 입력받은 도시 이름 가져오기
+
+// OpenWeatherMap API URL을 만들기
+// 'units=metric': 섭씨온도, 'lang=kr': 한국어 설명
+msg.url = 'https://api.openweathermap.org/data/2.5/weather?q=${city}&amp;appid=${API_KEY}&amp;units=metric&amp;lang=kr';
+
+return msg;
+```
+
+4. 
 
 
 

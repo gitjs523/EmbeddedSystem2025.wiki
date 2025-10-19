@@ -156,6 +156,7 @@ return msg;
 * 도시 이름을 입력하면 Node-RED가 외부 날씨 API에서 데이터를 가져와 가공하여 대시 보드에 현재 날씨 상태(온도, 습도)를 출력하는 과제.
 * OpenWeatherMap에 회원 가입하여 나의 api key를 받아 와야 함.
 * 사용 노드: inject 노드, ui_text 노드(또는 ui_template 노드), http request 노드, function 노드
+* 날씨는 서울 날씨로 정함.
 
 1. OpenWeatherMap 회원 가입한 후 홈페이지에서 'My API Keys'에 들어가 나의 api key를 받기
 
@@ -167,7 +168,7 @@ return msg;
 
 <img width="1127" height="198" alt="image" src="https://github.com/user-attachments/assets/a8f1dceb-9207-4c70-ad06-0c0c907a8c20" />
 
-3. 첫 번째 function 노드 'API URL' 노드 설정('https://openweathermap.org/current'을 통해 URl 만들기)
+3. 'API URL' 노드(function 노드) 설정('https://openweathermap.org/current'을 통해 URl 만들기)
 
 <img width="919" height="654" alt="image" src="https://github.com/user-attachments/assets/1ceb7c3b-d7d3-4883-aae0-e91d3cbef9a1" />
 
@@ -184,9 +185,33 @@ msg.url = 'https://api.openweathermap.org/data/2.5/weather?q=${city}&amp;appid=$
 return msg;
 ```
 
-4. 
+4. '날씨 데이터 호출' 노드(http request 노드) 설정
 
+    <img width="559" height="719" alt="image" src="https://github.com/user-attachments/assets/ae4f4dd7-2a71-4481-829b-b72dedf05d79" />
 
+    * 'https://api.openweathermap.org/data/2.5/weather?q=${city}&amp;appid=${API_KEY}&amp;units=metric&amp;lang=kr'에 'Seoul'과 'api 키'를 입력
+    * 출력 형식은 'JSON 오브젝트'
+
+5. '데이터 추출' 노드(function 노드) 설정
+
+<img width="920" height="453" alt="image" src="https://github.com/user-attachments/assets/671f74c6-587c-4720-859a-0fc9eedd339e" />
+   
+> 입력한 코드
+```
+let data = msg.payload;
+
+msg.payload = "현재 온도: " + data.main.temp + " °C, 습도: " + data.main.humidity + " %";
+
+return msg;
+```
+
+6. text 노드 설정
+
+    <img width="539" height="672" alt="image" src="https://github.com/user-attachments/assets/653b7efb-01bf-4a24-a0a9-7605f59df34a" />
+
+    <img width="551" height="742" alt="image" src="https://github.com/user-attachments/assets/2f94e56c-99c8-4988-ac37-343b0d67b2e9" />
+
+    * 이 노드의 경우 배포를 하려면 위와 같이 그룹을 지정해줘야 함.
 
 
 

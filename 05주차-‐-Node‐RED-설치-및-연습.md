@@ -317,8 +317,6 @@ return msg;
 ### 실행 결과
 * 타이머 작동 영상
 
-https://github.com/user-attachments/assets/ef07c970-58f7-4421-ac63-e32b6fcab7ef
-
 https://github.com/user-attachments/assets/aaafd203-98a3-4868-8401-8d183747dd99
 
 

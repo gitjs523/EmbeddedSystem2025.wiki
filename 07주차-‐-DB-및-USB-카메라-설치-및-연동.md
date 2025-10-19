@@ -1,8 +1,9 @@
 # 1. DB 설치 및 연동
-* 라즈베리파이에 mariaDB를 설치한다.
+* 라즈베리파이에 mariaDB를 설치
+* 설치 후 Node-Red에서 DHT11 데이터 DB 연동
 * mariaDB: mysql 기반 관계형 데이터베이스 
 
-## (1) 설치 진행
+## (1) MariaDB 설치 진행
 1. sudo apt-get install mariadb-server 입력해서 설치
 
 <img width="605" height="435" alt="image" src="https://github.com/user-attachments/assets/b8dd8efd-1388-468c-9456-e80465135021" />
@@ -57,9 +58,55 @@
 
 <img width="734" height="45" alt="image" src="https://github.com/user-attachments/assets/f8119fe2-3866-4633-bab8-dc04a2eb7fdb" />
 
-14.
+14. 'SELECT * FROM collect_data;' 입력하여 잘 들어간 건지 확인 가능
 
-15.
+<img width="504" height="127" alt="image" src="https://github.com/user-attachments/assets/bc0bf27b-e6c0-4ced-8228-f3bcbd586e08" />
+
+15. 명령어 두 가지를 실행해서 'collect_time' 칼럼명을 'time'으로 수정하고, 'sensor' 칼럼명을 'sensor_id'로 수정.
+* `ALTER TABLE collect_data CHANGE COLUMN collect_time time DATETIME;`
+* `ALTER TABLE collect_data CHANGE COLUMN sensor sensor_id varchar(30);`
+
+<img width="712" height="125" alt="image" src="https://github.com/user-attachments/assets/e63e6042-96f1-406d-afa2-12fe89f69479" />
+
+16. 'ALTER TABLE collect_data MODIFY COLUMN time datetime AFTER humidity;' 입력하여 time 컬럼을 맨 뒤로 이동 가능.
+
+<img width="706" height="61" alt="image" src="https://github.com/user-attachments/assets/57f53e24-a7a9-44dd-b4e0-d4c9dc6c4a39" />
+
+17. 'describe collect_data'를 입력하여 테이블의 속성 확인 가능
+
+<img width="658" height="183" alt="image" src="https://github.com/user-attachments/assets/3f32cd56-efa5-4551-ba4b-316bcf33c40a" />
+
+18. 실습 하기 앞서 'truncate [테이블명];'을 입력하여 테이블을 비워주기
+    * 'truncate collect_data;'
+
+<img width="653" height="37" alt="image" src="https://github.com/user-attachments/assets/7f8807e7-aca3-4b55-a676-66bd37f014b4" />
+
+19. 'exit'로 빠져나오기
+
+<img width="230" height="56" alt="image" src="https://github.com/user-attachments/assets/cc5b7140-a4e3-4134-bef5-c1ac901fb5c3" />
+
+
+
+## (2) Node-Red DHT11 데이터를 MariaDB에 연동
+### Node-Red에 mysql 설치
+* Node-Red에서 '설정 - 팔렛트 관리 - 설치가능한 노드'에서 'node-red-node-mysql' 검색해 설치
+
+<img width="286" height="598" alt="image" src="https://github.com/user-attachments/assets/de08e864-11b9-4d7d-9d3f-4d3d2c32a0b2" />
+
+<img width="637" height="130" alt="image" src="https://github.com/user-attachments/assets/a3e3f7c6-5561-41db-9f13-eddf9e6f7fbf" />
+
+<img width="182" height="47" alt="image" src="https://github.com/user-attachments/assets/065ef228-b9dc-428b-8e51-f14b32299dbe" />
+
+
+### Node-Red에 DHT11 센서 설치
+* 방금과 같은 방식으로 'node-red-contrib-dht-sensor'을 다운 받아 DHT11 센서 설치
+
+<img width="638" height="181" alt="image" src="https://github.com/user-attachments/assets/44ab37c4-efc9-4b5a-8b28-95f2ff57d32a" />
+
+<img width="158" height="49" alt="image" src="https://github.com/user-attachments/assets/e46b0e35-b62d-42e8-81d1-23b1d7bf7a24" />
+
+
+### 연동하기
 
 
 

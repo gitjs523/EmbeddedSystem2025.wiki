@@ -116,6 +116,42 @@
 
 <img width="982" height="337" alt="image" src="https://github.com/user-attachments/assets/fb3042d1-f1d9-4a8f-960c-c34abdcfc60a" />
 
+2. rpi-dht22 노드 설정
+
+<img width="553" height="579" alt="image" src="https://github.com/user-attachments/assets/0098b5de-04b1-4519-ae34-279292551b80" />
+
+3. function 노드 설정
+
+<img width="694" height="683" alt="image" src="https://github.com/user-attachments/assets/6e91dd0b-7c9c-438e-b91b-e9e096a93fac" />
+
+> 입력한 코드
+```
+var sensor = "'" + msg.topic + "'";
+var timezoneOffset = new Date().getTimezoneOffset() * 60000;
+var timezoneDate = new Date(Date.now() - timezoneOffset);
+var time = timezoneDate.toISOString().slice(0, 19).replace('T', ' ');
+var temp_c = msg.payload;
+var temp_f = temp_c * (9 / 5) + 32;
+var humid = msg.humidity;
+
+msg.topic = "INSERT INTO collect_data (`sensor`, `collect_time`, `temp_c`, `temp_f`, `humidity`) " +
+    "VALUES (" + sensor + ", '" + time + "', '" + temp_c + "', '" + temp_f + "', '" + humid + "')";
+
+return msg;
+```
+
+4. raspi_dht11 노드 설정
+
+<img width="544" height="426" alt="image" src="https://github.com/user-attachments/assets/d2174332-2ee0-4dc6-9e35-34231161e59e" />
+
+<img width="551" height="659" alt="image" src="https://github.com/user-attachments/assets/4c714aad-a550-4e2c-b60f-fe95304afc01" />
+
+* MySQLdatabase에 들어가 설정
+
+5.
+
+6.
+
 
 
 

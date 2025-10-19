@@ -200,11 +200,11 @@ return msg;
 
 6. '데이터 추출' 노드(function 노드) 설정
 
-<img width="694" height="718" alt="image" src="https://github.com/user-attachments/assets/eccd2490-eb93-4f16-b1bc-3689e9847167" />
-   
+<img width="695" height="764" alt="image" src="https://github.com/user-attachments/assets/797dc608-2696-4e23-9fb5-0626e897bb0a" />
+
 > 입력한 코드
 ```
-let data = msg.payload;
+const data = msg.payload;
 
 // API 응답에 오류가 있는 경우 대비
 if (!data.main) {
@@ -218,22 +218,108 @@ return msg;
 
 7. text 노드 설정
 
+    * 'Value format'을 '{{msg.payload}}'로 설정
+
     <img width="539" height="672" alt="image" src="https://github.com/user-attachments/assets/653b7efb-01bf-4a24-a0a9-7605f59df34a" />
 
     <img width="551" height="742" alt="image" src="https://github.com/user-attachments/assets/2f94e56c-99c8-4988-ac37-343b0d67b2e9" />
 
-    * 이 노드의 경우 배포를 하려면 위와 같이 그룹을 지정해줘야 함.
+    * 이 text 노드의 경우 배포를 하려면 위와 같이 그룹을 지정해줘야 함.
+
+8. 플로우 배포 후에 도시 이름 노드의 버튼을 누르기
+
+<img width="1360" height="666" alt="image" src="https://github.com/user-attachments/assets/59b84355-d044-4493-8526-8b2e7016b11b" />
+
+9. 구글 주소 창에 ['http://<본인의 라즈베리파이 ip>:1880/ui']를 입력하여 웹사이트에 들어가 날씨 정보 확인
+
+### 실행 결과
+
+<img width="1261" height="902" alt="image" src="https://github.com/user-attachments/assets/cc4da3f5-5a1a-471b-a5d7-08ce7d5bcf51" />
 
 
 
 ## 과제 2: 사용자 지정 타이머 및 카운트다운 알림 시스템
+* 목표: 웹 대시보드에서 시간을 설정하고 시작 버튼을 누르면 설정된 시간 후에 알림 메시지가 출력 되는 타이머 시스템을 구현하기. 
+* 사용 노드: ui_numeric(시간 입력) 노드, ui_button(타이머 시작) 노드, delay(또는 trigger) 노드, debug 노드, ui_notification(알림 출력) 노드
+
+1. 다음과 같이 노드를 배치하여 플로우 구성
+
+<img width="1093" height="319" alt="image" src="https://github.com/user-attachments/assets/730ad8fc-a1a3-491d-9d35-cb046d5dd0b3" />
+
+<img width="1143" height="472" alt="image" src="https://github.com/user-attachments/assets/e8fa06e2-82a4-40e9-b069-1c0eebe05884" />
+
+2. '시간 설정' 노드(ui_numeric 노드) 설정
+
+<img width="557" height="785" alt="image" src="https://github.com/user-attachments/assets/a32f398d-879d-4fd4-80f7-cb5fa8775bb5" />
+
+3. '시간 저장' 노드(change 노드) 설정
+
+<img width="554" height="581" alt="image" src="https://github.com/user-attachments/assets/5bfd0798-84b5-45a0-9dfa-b3d198dfb181" />
+
+* 지연 시킬 시간의 값을 넣을 변수를 delaytime으로 설정
+
+4. '시작 버튼' 노드(ui_button 노드) 설정
+
+<img width="545" height="787" alt="image" src="https://github.com/user-attachments/assets/fb991308-839b-494c-8cd0-3e1e7de3b6e4" />
+
+5. '지연 시간 설정' 노드(function 노드) 설정
+
+<img width="697" height="777" alt="image" src="https://github.com/user-attachments/assets/5834bfde-4b85-40bc-a6db-7454e43a3b79" />
 
 
+> 입력한 코드
+
+```
+const seconds = Number(flow.get("delaytime")) || 0;
+
+if (seconds <= 0) {
+    node.warn("타이머 시간을 설정해주십시오."); 
+    return null;
+}
+
+msg.delay = seconds * 1000;
+msg.payload = seconds;
+
+return msg;
+```
+    * 지연 시킬 시간을 0으로 설정하고 버튼을 누르면 디버그 창에서 경고가 나옴.
 
 
+6. '메시지 지연 시간' 노드(delay 노드) 설정
 
+<img width="548" height="447" alt="image" src="https://github.com/user-attachments/assets/a5b6e4b2-7a56-4bca-a8c7-37df0997f6eb" />
 
+* '지정한 시간 지연'이 아닌 'msg.delay에 지연을 설정' 선택
 
+<img width="543" height="509" alt="image" src="https://github.com/user-attachments/assets/c5b8383b-bd82-4bad-b0ba-f8c7bd9a4209" />
+
+* **타이머가 카운트 다운을 마친 후 알림 메시지가 뜰 때까지 걸리는 시간**을 1밀리초로 설정
+
+7. '알림 메시지 생성' 노드(change 노드) 설정
+
+<img width="552" height="654" alt="image" src="https://github.com/user-attachments/assets/3081fd51-575c-4515-a6be-5d7b66365b5e" />
+
+* 타이머가 종료되면 '타이머 종료' 라는 알림 메시지 출력
+
+8. '타이머 종료 알림' 노드(ui_notification 노드) 설정
+
+<img width="559" height="677" alt="image" src="https://github.com/user-attachments/assets/9e1de6a5-67be-40eb-9a4b-7328f8b99d55" />
+
+* 타이머 종료 알림 메시지가 지속되는 시간을 2초로 설정
+
+9. 플로우 배포 후 웹사이트 들어가기
+    * 과제 1에서 들어갔던 웹사이트랑 동일한 주소로 들어가면 항목에 타이머가 있음)
+    
+    <img width="1152" height="334" alt="image" src="https://github.com/user-attachments/assets/97543498-dd59-4887-bb75-83650c59c1dc" />
+  
+    <img width="1164" height="892" alt="image" src="https://github.com/user-attachments/assets/a4ffbd23-07ba-4cf0-8115-b65d339aec25" />
+
+### 실행 결과
+* 타이머 작동 영상
+
+https://github.com/user-attachments/assets/ef07c970-58f7-4421-ac63-e32b6fcab7ef
+
+* 타이머 작동 시 디버그 창
 
 
 

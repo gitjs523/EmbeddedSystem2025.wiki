@@ -95,6 +95,8 @@
 
 <img width="637" height="130" alt="image" src="https://github.com/user-attachments/assets/a3e3f7c6-5561-41db-9f13-eddf9e6f7fbf" />
 
+* 설치된 모습
+
 <img width="182" height="47" alt="image" src="https://github.com/user-attachments/assets/065ef228-b9dc-428b-8e51-f14b32299dbe" />
 
 
@@ -103,11 +105,16 @@
 
 <img width="638" height="181" alt="image" src="https://github.com/user-attachments/assets/44ab37c4-efc9-4b5a-8b28-95f2ff57d32a" />
 
+* 설치된 모습
+
 <img width="158" height="49" alt="image" src="https://github.com/user-attachments/assets/e46b0e35-b62d-42e8-81d1-23b1d7bf7a24" />
 
 
 ### 연동하기
 
+1. 아래와 같이 노드를 연결하여 플로우 구성
+
+<img width="982" height="337" alt="image" src="https://github.com/user-attachments/assets/fb3042d1-f1d9-4a8f-960c-c34abdcfc60a" />
 
 
 

@@ -115,7 +115,7 @@ while True:
        print('P1 off -> led1 off')
 ```
 
-<img width="1047" height="692" alt="image" src="https://github.com/user-attachments/assets/d1d60514-05c7-422e-bcfb-2ed2f41c2d10" />
+<img width="1044" height="670" alt="image" src="https://github.com/user-attachments/assets/c047713b-2fa0-413a-af13-708a3d1fbae7" />
 
 
 ### 실습 결과

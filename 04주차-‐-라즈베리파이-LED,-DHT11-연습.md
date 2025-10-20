@@ -209,9 +209,14 @@ https://github.com/user-attachments/assets/dc5bb899-3ab0-4d66-ae03-4cb3177a75cc
 
 * DHT11 디지털 온습도 센서를 이용하는 실습
 
-* 연결 구조
+### 연결 구조
 
 ![KakaoTalk_20250928_234913615](https://github.com/user-attachments/assets/9d897119-dba8-440b-b4f7-2cf67b8becc4)
+
+* 온습도 센서 VCC : 1번 핀 (3.3v) - 3.3v 전압 핀
+* 온습도 센서 GND : 6번 핀 (Ground) - ground
+* 온습도 센서 DAT : GPIO 4 (7번핀)
+
 
 ### 실습 과정
 
@@ -232,24 +237,68 @@ git clone https://github.com/adafruit/Adafruit_Python_DHT.git
 
 4. 'sudo python setup.py install' 명령어 실행. 명령어 실행이 안될 경우 'sudo python setup.py install --force-pi'로 실행
 
-<img width="612" height="281" alt="image" src="https://github.com/user-attachments/assets/e41ac272-2f4c-434a-962c-b7fa356a2320" />
-
 <img width="725" height="159" alt="image" src="https://github.com/user-attachments/assets/8971174a-a002-4573-9945-5bad439b2b01" />
-
-
 
 5. 홈으로 이동해서 'sudo apt-get install -y libgpiod-dev' 명령어로 libgpiod 설치
 
+<img width="596" height="302" alt="image" src="https://github.com/user-attachments/assets/015634b8-9395-44b4-a3ea-08f5694a953e" />
 
-6. 'git clone https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git' 입력
+6. 'git clone https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git' 입력하여 libgpiod 소스 코드 다운로드
 
-7. 'python3 -m venv ~/dht11_env' 입력하여 가상 환경 생성
+<img width="597" height="113" alt="image" src="https://github.com/user-attachments/assets/2118aa61-1169-4f39-b692-75183c9aa2a1" />
 
+7. 다음 코드들을 입력
+    * cd libgpiod
+    * ./autogen.sh
+    * ./configure
+    * make
+    * sudo make install
 
+<img width="589" height="180" alt="image" src="https://github.com/user-attachments/assets/ef560341-df09-49ed-88ac-1c24f126b202" />
 
-<img width="606" height="46" alt="image" src="https://github.com/user-attachments/assets/cbe254ec-fae0-4ae7-be3e-8f0d63aee2b4" />
+8. 'gpiodetect' 입력하여 libgpiod가 제대로 설치되었는지 확인
 
-6. 'cd Adafruit_Python_DHT/examples' 입력한 후 'sudo nano dht11.py' 입력
+<img width="537" height="51" alt="image" src="https://github.com/user-attachments/assets/d77280c1-68ef-4cd5-80fa-debbd8324700" />
+
+9. 'python3 -m venv ~/dht11_env' 입력하여 가상 환경 생성
+
+<img width="517" height="40" alt="image" src="https://github.com/user-attachments/assets/263bf398-deec-46e2-84a0-1925f84af279" />
+
+10. 'source ~/dht11_env/bin/activate' 입력하여 가상 환경 활성화
+
+<img width="428" height="42" alt="image" src="https://github.com/user-attachments/assets/99179fb3-74bc-4067-a6d9-591ff52b6f90" />
+
+11. 'pip3 install adafruit-circuitpython-dht' 입력하여 python 가상환경을 사용해서 가상환경 내에서 라이브러리를 다운.
+
+<img width="614" height="302" alt="image" src="https://github.com/user-attachments/assets/38c76d0f-1876-4c95-9c9c-cf6235611eac" />
+
+* 이제 adafruit를 import해서 파이썬에서 dht11 데이터 받기 가능
+
+12. 코드 작성하여 저장
+
+> 입력한 코드
+```
+import time
+import board
+import adafruit_dht
+
+dhtDevice = adafruit_dht.DHT11(board.D4)
+temperature_c = dhtDevice.temperature        
+temperature_f = temperature_c * (9 / 5) + 32    
+humidity = dhtDevice.humidity
+print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temperature_c, humidity))
+time.sleep(2.0)
+```
+
+<img width="1045" height="597" alt="image" src="https://github.com/user-attachments/assets/7b291780-5201-4f6b-895b-7eef592c04db" />
+
+* 코드를 작성하고 'dht11test.py'라는 이름으로 저장
+
+13. 'python3 dht11test.py' 입력하여 실행
+
+<img width="606" height="267" alt="image" src="https://github.com/user-attachments/assets/59fdf78a-dac7-407b-8386-f677ef1eb7aa" />
+
+* 현재 오류가 발생
 
 
 

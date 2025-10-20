@@ -215,24 +215,27 @@ https://github.com/user-attachments/assets/dc5bb899-3ab0-4d66-ae03-4cb3177a75cc
 
 ### 실습 과정
 
-<img width="595" height="209" alt="image" src="https://github.com/user-attachments/assets/d38e90fa-ef79-4cc8-a0b9-77876d0eaf17" />
-
 1. 'sudo apt-get update' 와 'sudo apt-get upgrade'로 운영체제 업그레이드
 ```
 git clone https://github.com/adafruit/Adafruit_Python_DHT.git
 ```
 
-<img width="650" height="99" alt="image" src="https://github.com/user-attachments/assets/d9eece20-738a-4979-982e-0a176855ad92" />
+<img width="595" height="209" alt="image" src="https://github.com/user-attachments/assets/d38e90fa-ef79-4cc8-a0b9-77876d0eaf17" />
 
 2. 'git clone https://github.com/adafruit/Adafruit_Python_DHT.git'으로 라이브러리 설치
 
-<img width="332" height="43" alt="image" src="https://github.com/user-attachments/assets/c6694656-486b-4b1b-ab8a-6600840f7197" />
+<img width="650" height="99" alt="image" src="https://github.com/user-attachments/assets/d9eece20-738a-4979-982e-0a176855ad92" />
 
 3. 'ls' 입력 후 'cd Adafruit_Python_DHT' 입력
 
-<img width="612" height="281" alt="image" src="https://github.com/user-attachments/assets/e41ac272-2f4c-434a-962c-b7fa356a2320" />
+<img width="332" height="43" alt="image" src="https://github.com/user-attachments/assets/c6694656-486b-4b1b-ab8a-6600840f7197" />
 
 4. 'sudo python setup.py install' 명령어 실행. 명령어 실행이 안될 경우 'sudo python setup.py install --force-pi'로 실행
+
+<img width="612" height="281" alt="image" src="https://github.com/user-attachments/assets/e41ac272-2f4c-434a-962c-b7fa356a2320" />
+
+<img width="725" height="159" alt="image" src="https://github.com/user-attachments/assets/8971174a-a002-4573-9945-5bad439b2b01" />
+
 
 
 5. 홈으로 이동해서 'sudo apt-get install -y libgpiod-dev' 명령어로 libgpiod 설치

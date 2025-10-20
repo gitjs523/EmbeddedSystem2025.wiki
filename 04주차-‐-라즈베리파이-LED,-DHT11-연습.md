@@ -155,9 +155,14 @@ while True:
         print("switch: off")
 ```
 
+<img width="1051" height="817" alt="image" src="https://github.com/user-attachments/assets/afe013b5-9fee-4962-a21c-c46d49756448" />
+
+
 ### 실습 결과
 
 https://github.com/user-attachments/assets/ab559843-21c7-4567-8f8e-0501cfdf2284
+
+
 
 ## LED 실습 3: Pull-down 저항 예시
 

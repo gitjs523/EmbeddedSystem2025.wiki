@@ -196,9 +196,13 @@ while True:
         print("switch : on")
 ```
 
+<img width="1041" height="815" alt="image" src="https://github.com/user-attachments/assets/b07716e1-e9c6-4043-a5e2-75b873cf2623" />
+
+
 ### 실습 결과
 
 https://github.com/user-attachments/assets/dc5bb899-3ab0-4d66-ae03-4cb3177a75cc
+
 
 
 ## DHT11 실습

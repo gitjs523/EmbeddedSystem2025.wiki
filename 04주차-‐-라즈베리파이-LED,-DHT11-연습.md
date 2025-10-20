@@ -107,7 +107,7 @@ led = LED(12)
 
 while True:
    number_input = int(input("Enter 0 or 1: "))
-   if number_input ==1:
+   if number_input == 1:
        led.on()
        print('P1 on -> led1 on')
    elif number_input == 0:

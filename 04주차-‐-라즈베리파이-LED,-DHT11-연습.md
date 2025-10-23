@@ -297,9 +297,14 @@ time.sleep(2.0)
 
 13. 'python3 dht11test.py' 입력하여 실행
 
+### 오류 발생 및 문제 해결
+
 <img width="606" height="267" alt="image" src="https://github.com/user-attachments/assets/59fdf78a-dac7-407b-8386-f677ef1eb7aa" />
 
-* 현재 오류가 발생
+<img width="1043" height="813" alt="image" src="https://github.com/user-attachments/assets/4e869042-ee6c-4add-83eb-f46085a8a058" />
+
+
+* 
 
 
 

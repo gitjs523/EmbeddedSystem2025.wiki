@@ -221,13 +221,14 @@ https://github.com/user-attachments/assets/dc5bb899-3ab0-4d66-ae03-4cb3177a75cc
 ### 실습 과정
 
 1. 'sudo apt-get update' 와 'sudo apt-get upgrade'로 운영체제 업그레이드
-```
-git clone https://github.com/adafruit/Adafruit_Python_DHT.git
-```
 
 <img width="595" height="209" alt="image" src="https://github.com/user-attachments/assets/d38e90fa-ef79-4cc8-a0b9-77876d0eaf17" />
 
 2. 'git clone https://github.com/adafruit/Adafruit_Python_DHT.git'으로 라이브러리 설치
+
+```
+git clone https://github.com/adafruit/Adafruit_Python_DHT.git
+```
 
 <img width="650" height="99" alt="image" src="https://github.com/user-attachments/assets/d9eece20-738a-4979-982e-0a176855ad92" />
 

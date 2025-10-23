@@ -299,12 +299,13 @@ time.sleep(2.0)
 
 ### 오류 발생 및 문제 해결
 
+* 아래와 같은 문제가 발생. Chat GPT를 토대로 문제 해결해보기
+
 <img width="606" height="267" alt="image" src="https://github.com/user-attachments/assets/59fdf78a-dac7-407b-8386-f677ef1eb7aa" />
 
 <img width="1043" height="813" alt="image" src="https://github.com/user-attachments/assets/4e869042-ee6c-4add-83eb-f46085a8a058" />
 
 
-* 
 
 
 

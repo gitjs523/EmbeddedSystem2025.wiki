@@ -316,7 +316,7 @@ time.sleep(2.0)
 
 
 
-3. 가상 환경이 활성화 된 상태에서 'pip install adafruit-blinka adafruit-circuitpython-dht' 입력하기
+3. 가상 환경이 활성화 된 상태에서 'pip install adafruit-blinka adafruit-circuitpython-dht' 입력하여 설치
 
 <img width="642" height="383" alt="image" src="https://github.com/user-attachments/assets/70dfdc0a-d88c-4146-b8c8-efec42ab9919" />
 

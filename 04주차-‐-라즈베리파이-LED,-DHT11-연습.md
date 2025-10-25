@@ -305,10 +305,20 @@ time.sleep(2.0)
 
 <img width="1043" height="813" alt="image" src="https://github.com/user-attachments/assets/4e869042-ee6c-4add-83eb-f46085a8a058" />
 
-1. 가상환경이 활성화 된 상태에서 'pip install adafruit-blinka adafruit-circuitpython-dht' 입력하기
+
+1. 가상 환경 비활성화 된 상태에서 'sudo apt install python3-rpi.gpio' 입력하여 설치
+
+<img width="601" height="525" alt="image" src="https://github.com/user-attachments/assets/200fc4fd-ab65-4b14-9084-4cdde8db9394" />
+
+2. `python3 -c "import RPi.GPIO as GPIO; print('RPi.GPIO OK')"` 입력하여 제대로 설치가 되었는지 확인
+
+<img width="599" height="34" alt="image" src="https://github.com/user-attachments/assets/357a914e-bd2a-4de6-8171-8774782a4413" />
+
+
+
+3. 가상 환경이 활성화 된 상태에서 'pip install adafruit-blinka adafruit-circuitpython-dht' 입력하기
 
 <img width="642" height="383" alt="image" src="https://github.com/user-attachments/assets/70dfdc0a-d88c-4146-b8c8-efec42ab9919" />
-
 
 
 

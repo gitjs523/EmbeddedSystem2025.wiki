@@ -305,6 +305,9 @@ time.sleep(2.0)
 
 <img width="1043" height="813" alt="image" src="https://github.com/user-attachments/assets/4e869042-ee6c-4add-83eb-f46085a8a058" />
 
+1. 가상환경이 활성화 된 상태에서 'pip install adafruit-blinka adafruit-circuitpython-dht' 입력하기
+
+<img width="642" height="383" alt="image" src="https://github.com/user-attachments/assets/70dfdc0a-d88c-4146-b8c8-efec42ab9919" />
 
 
 

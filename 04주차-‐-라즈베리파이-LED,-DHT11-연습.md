@@ -314,12 +314,13 @@ time.sleep(2.0)
 
 <img width="599" height="34" alt="image" src="https://github.com/user-attachments/assets/357a914e-bd2a-4de6-8171-8774782a4413" />
 
-
-
 3. 가상 환경이 활성화 된 상태에서 'pip install adafruit-blinka adafruit-circuitpython-dht' 입력하여 설치
 
 <img width="642" height="383" alt="image" src="https://github.com/user-attachments/assets/70dfdc0a-d88c-4146-b8c8-efec42ab9919" />
 
+4. (가상 환경이 활성화 된 상태에서) 'pip install RPi.GPIO' 입력하여 설치
+
+<img width="610" height="253" alt="image" src="https://github.com/user-attachments/assets/1c4459d0-557e-4de4-96cf-f6738bd0f6a2" />
 
 
 

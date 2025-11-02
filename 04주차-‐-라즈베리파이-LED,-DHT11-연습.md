@@ -330,7 +330,13 @@ time.sleep(2.0)
 
 <img width="601" height="52" alt="image" src="https://github.com/user-attachments/assets/eb49cedb-86d3-419c-bd5e-74c5604383b7" />
 
+7. (가상 환경에서) 'sudo apt install -y libgpiod-dev gpiod' 입력
 
+<img width="605" height="146" alt="image" src="https://github.com/user-attachments/assets/f49b4c60-1024-48d4-9349-a0c1274575e6" />
+
+8. 이어서 'pip install --upgrade adafruit-blinka' 입력하여 Adafruit Blinka 관련 패키지 재설치 / 업데이트
+
+<img width="601" height="633" alt="image" src="https://github.com/user-attachments/assets/3f134f7d-e4fb-4279-a83b-823ddaf0589d" />
 
 
 

@@ -322,7 +322,13 @@ time.sleep(2.0)
 
 <img width="610" height="253" alt="image" src="https://github.com/user-attachments/assets/1c4459d0-557e-4de4-96cf-f6738bd0f6a2" />
 
+5. (가상 환경에서) 'sudo apt install libgpiod3 python3-libgpiod -y' 입력하여 설치
 
+<img width="602" height="147" alt="image" src="https://github.com/user-attachments/assets/b5082af5-15ed-41e3-b4de-025c7f7bc803" />
+
+6. 'sudo ln -s /usr/lib/arm-linux-gnueabihf/libgpiod.so.3 /usr/lib/arm-linux-gnueabihf/libgpiod.so.2' 입력하여 libgpiod3을 libgpiod2로 심볼릭 링크 만들어주기
+
+<img width="601" height="52" alt="image" src="https://github.com/user-attachments/assets/eb49cedb-86d3-419c-bd5e-74c5604383b7" />
 
 
 

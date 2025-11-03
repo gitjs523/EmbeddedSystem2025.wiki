@@ -235,11 +235,6 @@ return msg;
 <img width="1035" height="436" alt="image" src="https://github.com/user-attachments/assets/631b6631-7971-45fb-aa0a-890ce17c5f0a" />
 
 
-
-
-
-
-
 # 3. 개별 프로젝트 관련
 * 주제가 잘 생각이 안 나서 챗지피티에게 여러 아이디어를 얻어보았다.
 * 일단은 1번 주제를 생각중이다.

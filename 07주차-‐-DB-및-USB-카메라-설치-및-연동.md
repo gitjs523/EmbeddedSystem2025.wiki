@@ -148,9 +148,6 @@ return msg;
 
 * MySQLdatabase에 들어가 설정
 
-5.
-
-6.
 
 * dht11과 관련한 문제가 있어 우선 dht11 실습은 건너뜀.
 
@@ -165,22 +162,77 @@ return msg;
 
 # 2. USB 카메라 설치 및 연동
 
+## (1) USB 카메라 설치
+
+1. 'npm install node-red-contrib-usbcamera' 입력하여 설치
+
+<img width="607" height="151" alt="image" src="https://github.com/user-attachments/assets/eb809281-3ed4-406f-99d0-71d1df3c7ff8" />
+
+2. 'sudo apt-get install fswebcam' 입력하여 소프트웨어 설치
+
+<img width="607" height="348" alt="image" src="https://github.com/user-attachments/assets/bbbde3e2-5132-4596-8b72-692f22df202f" />
+
+3. 'v4l2-ctl --list-devices' 입력하여 카메라 연결 확인
+
+<img width="578" height="489" alt="image" src="https://github.com/user-attachments/assets/914a4246-9521-404c-be29-11792f47cbe4" />
+
+4. Node-RED 팔렛트 관리에서 다음과 같이 노드 설치
+    * 'node-red-contrib-usbcamera' 설치
+
+    <img width="636" height="294" alt="image" src="https://github.com/user-attachments/assets/ac0c27fa-1789-4a21-97de-a24e87c6466f" />
+
+    * 'node-red-node-base64' 설치
+
+    <img width="637" height="157" alt="image" src="https://github.com/user-attachments/assets/9a68a5eb-ab03-4ae0-8504-299cbc98d48a" />
+
+    * 'node-red-contrib-image-output' 설치
+
+    <img width="639" height="194" alt="image" src="https://github.com/user-attachments/assets/c189faa8-84dc-434f-8713-0787e2b8920f" />
+
+## (2) USB 카메라 연동
+
+1. 다음과 같이 플로우 구성
+    * 사용한 노드: inject 노드, usbcamera 노드, base64 노드, template 노드, ui_template 노드, image 노드
+
+<img width="1071" height="288" alt="image" src="https://github.com/user-attachments/assets/ce4cd165-64a4-41fa-9f92-ff17e7a3d023" />
 
 
 
+2. inject 노드는 설정
+    * 기본 설정 수정 불필요
 
+<img width="641" height="824" alt="image" src="https://github.com/user-attachments/assets/6fca5835-a8c0-41a8-885a-00c28a3c0c2d" />
 
+3. usbcamera 노드 설정
+    * 파일 모드 : Buffer
 
+<img width="558" height="548" alt="image" src="https://github.com/user-attachments/assets/1bd1e470-53d7-4c30-a611-248952be94d5" />
 
+4. base64 노드 설정
+    * 기본 설정 수정 불필요
 
+<img width="547" height="313" alt="image" src="https://github.com/user-attachments/assets/2c38c980-7442-430a-897a-bad2262b37c6" />
 
+5. template 노드(주황색 노드) 설정 
+    * `<img width="320px" height="240px" src="data:image/jpeg;base64,{{payload}}">` 입력
 
+<img width="861" height="829" alt="image" src="https://github.com/user-attachments/assets/c34f2e35-a7b6-4ccd-a63d-44e4dee2add4" />
 
+6. ui_template 노드(청록색 노드) 설정
+    * `<div ng-bind-html="msg.payload"></div>`는 기본적으로 입력되어 있음.
 
+<img width="561" height="831" alt="image" src="https://github.com/user-attachments/assets/996e0413-b240-4464-ba31-1f33c2515dbb" />
 
+7. image preview노드(image 노드) 설정
+    * 기본 설정 수정 불필요
 
+<img width="557" height="437" alt="image" src="https://github.com/user-attachments/assets/7855bdac-9707-4ff7-8829-656f2b550d84" />
 
+8. 플로우 배포 후 inject 노드 버튼 눌러 이미지 촬영
 
+### 실습 결과
+
+<img width="1035" height="436" alt="image" src="https://github.com/user-attachments/assets/631b6631-7971-45fb-aa0a-890ce17c5f0a" />
 
 
 

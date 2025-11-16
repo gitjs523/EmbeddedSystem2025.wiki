@@ -338,6 +338,35 @@ time.sleep(2.0)
 
 <img width="601" height="633" alt="image" src="https://github.com/user-attachments/assets/3f134f7d-e4fb-4279-a83b-823ddaf0589d" />
 
+### (문제 해결 과정) Thonny 에디터에서 가상 환경 선택하기
+
+1. Thonny에서 상단에 'Run'을 클릭 후 'Configure interpreter...' 클릭
+
+<img width="1065" height="839" alt="image" src="https://github.com/user-attachments/assets/9ff0e64c-02bc-4157-8d5e-5655bacaab26" />
+
+<img width="1066" height="838" alt="image" src="https://github.com/user-attachments/assets/0141bc7a-2066-492a-8ec4-703327ff36e9" />
+
+2. Interpreter 탭에서 '...'으로 되어 있는 버튼 클릭하여 탐색기 창을 열기
+
+<img width="629" height="533" alt="image" src="https://github.com/user-attachments/assets/24af0edc-5758-410a-a227-bfdd993df991" />
+
+3. 탐색기 창에서 'dht11_env' 클릭하여 들어가고, 'bin' 클릭 후 'python3' 클릭한 후 OK 버튼 누르기
+
+<img width="1216" height="934" alt="image" src="https://github.com/user-attachments/assets/7dc1a32b-56d7-482d-ab81-3a1483da2b78" />
+
+<img width="1216" height="931" alt="image" src="https://github.com/user-attachments/assets/a5d190ee-f408-4109-a869-9c098ee46d7c" />
+
+<img width="1212" height="926" alt="image" src="https://github.com/user-attachments/assets/6d81af93-e690-4400-ad7f-251526c04afc" />
+
+<img width="630" height="530" alt="image" src="https://github.com/user-attachments/assets/714150f9-710a-4b46-90cd-6793672e68e0" />
+
+    * OK를 누르면 Thonny 에디터창의 우측 아래에 경로가 바뀌어 있음.
+
+<img width="1066" height="844" alt="image" src="https://github.com/user-attachments/assets/c5b1cc45-7de6-4c56-b02b-5f49fcc08546" />
+
+
+
+
 
 
 

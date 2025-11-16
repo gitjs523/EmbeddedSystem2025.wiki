@@ -360,7 +360,7 @@ time.sleep(2.0)
 
 <img width="630" height="530" alt="image" src="https://github.com/user-attachments/assets/714150f9-710a-4b46-90cd-6793672e68e0" />
 
-    * OK를 누르면 Thonny 에디터창의 우측 아래에 경로가 바뀌어 있음.
+4. OK를 누르면 Thonny 에디터창의 우측 아래에 경로가 바뀌어 있음.
 
 <img width="1066" height="844" alt="image" src="https://github.com/user-attachments/assets/c5b1cc45-7de6-4c56-b02b-5f49fcc08546" />
 

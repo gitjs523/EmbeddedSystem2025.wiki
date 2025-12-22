@@ -364,7 +364,9 @@ time.sleep(2.0)
 
 <img width="1066" height="844" alt="image" src="https://github.com/user-attachments/assets/c5b1cc45-7de6-4c56-b02b-5f49fcc08546" />
 
-* 이후에도 오류가 떠서 계속 진행.
+* 이후에도 오류가 떠서 계속 진행하다가 막혔다.
+
+
 
 
 

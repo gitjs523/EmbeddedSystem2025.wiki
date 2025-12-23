@@ -381,34 +381,100 @@ https://github.com/user-attachments/assets/aaafd203-98a3-4868-8401-8d183747dd99
     * 강의 자료에 debug 노드도 필수 노드로 나와 있다. debug 노드와 ui_text 노드 둘 다 출력 포트 부분이 없어서 서로를 연결하기 어려워 동시에 사용하기 어렵다.
     * debug 노드와 ui_text 노드 둘 중 하나를 사용해야 하므로 이 실습에서는 ui_text 노드를 사용하기로 한다.
 
-1. 
+1. 우선 이미지와 같이 ` ui_text input 노드 - function 노드 - switch 노드 - ui_text 노드(두 개 병렬 연결) `로 플로우를 구성
+
+<img width="825" height="250" alt="image" src="https://github.com/user-attachments/assets/19a93378-ccde-458e-be70-207da3b70df7" />
+
+2. ui_text input 노드의 그룹과 탭 지정 후 설정 완료
+    * 그룹 이름: [문자 변환] 대문자와 금지어
+    * 탭 이름: 문자 변환
+
+<img width="565" height="728" alt="image" src="https://github.com/user-attachments/assets/091a25b3-dcec-4e40-a987-67fbc2f08efa" />
+
+<img width="564" height="726" alt="image" src="https://github.com/user-attachments/assets/c46f427c-85bd-4f21-985d-073812baf91a" />
+
+<img width="562" height="730" alt="image" src="https://github.com/user-attachments/assets/2462582c-cc90-4423-bb87-a53da78f1892" />
+
+3. '대문자 변환' 노드(function 노드)에 강의 자료를 따라 자바스크립트 코드 입력 후 설정
+
+<img width="911" height="51" alt="image" src="https://github.com/user-attachments/assets/73c60b2b-2be0-4e34-b6d2-fb6a1bf9dc5d" />
+
+<img width="719" height="730" alt="image" src="https://github.com/user-attachments/assets/ce04386a-7082-4770-8e86-9a57966c5524" />
+
+> 입력한 코드
+```
+msg.payload = msg.payload.toUpperCase();
+return msg;
+```
+
+4. '금지어 판별' 노드(switch 노드) 설정
+    * `+추가` 버튼을 누르면 노드 2개에 각각 다른 정보를 보낼 수 있다.
+    * 1번 항목에 `contains` 선택 후 `ERROR` 입력하여 금지어를 설정하고 2번 항목은 `그 외`로 선택한다.
+    * function 노드에서 이미 문자가 전부 대문자로 변환되었기에 'error' 대신 'ERROR'을 감지해야 한다.
+
+<img width="567" height="727" alt="image" src="https://github.com/user-attachments/assets/4154b5e9-0900-498b-bb1a-f5fc1dcecc45" />
+
+<img width="567" height="729" alt="image" src="https://github.com/user-attachments/assets/fb87165f-4900-43be-b862-52771c2a0727" />
+
+5. '금지어' 노드(ui_text 노드) 설정에서 ui_text input 노드와 같은 그룹과 탭 지정 후 라벨 입력
+    * 라벨 이름: 금지어
+
+<img width="560" height="727" alt="image" src="https://github.com/user-attachments/assets/ca37bada-2e3f-4513-ab42-df0628111a2b" />
 
 
+6. '대문자' 노드(ui_text 노드) 설정에서도 ui_text input 노드와 같은 그룹과 탭 지정 후 라벨 입력
+    * 라벨 이름: 대문자
+
+<img width="562" height="731" alt="image" src="https://github.com/user-attachments/assets/7e0fcc14-868b-4fcd-b3da-fbfd152d0185" />
+
+7. 이 후 switch 노드의 출력 포트를 각각 알맞은 ui_text 노드에 연결하기
+    * 출력 포트 한 개 두 개의 노드를 연결하면 안 됨.
+    * 아래 이미지는 노드의 출력 포트를 잘 못 연결한 예시
+
+<img width="977" height="257" alt="image" src="https://github.com/user-attachments/assets/603046d5-47a5-4bf9-98e0-2cddab2dafcd" />
+
+8. 올바르게 연결되어 완성 된 플로우를 배포
+
+<img width="991" height="267" alt="image" src="https://github.com/user-attachments/assets/c46ccc13-5cd1-4cef-8e93-72ef2e3740d9" />
+
+9. 배포 후 Node-RED 대시보드에 접속하여 확인 후 값 입력해보기
+    * 대시보드 주소: `http://[라즈베리파이의_IP_주소]:1880/ui`
+
+<img width="1352" height="772" alt="image" src="https://github.com/user-attachments/assets/8ed58982-2c06-4341-a3fd-3516f35410c6" />
 
 
+### 실행 결과
+
+* 'error'을 입력하면 금지어 항목에 'ERROR'가 출력 된다.
+
+<img width="1279" height="698" alt="image" src="https://github.com/user-attachments/assets/f9f140a0-82f6-4fe2-a689-062dc95c6778" />
 
 
+* 'err'를 입력하니 대문자 항목에 'ERR'로 출력 된다.
+    * 그런데 금지어 항목에 출력 된 'ERROR'는 안 사라지는 듯 하다.
+    
+<img width="1274" height="672" alt="image" src="https://github.com/user-attachments/assets/bf5fe3f8-263a-47f8-8785-fc8cc409fd7c" />
 
 
+* 'hello'를 입력하니 예상대로 'HELLO'가 출력 된다.
+
+<img width="1277" height="744" alt="image" src="https://github.com/user-attachments/assets/bf1d8436-c81d-4cd9-897e-07971b279677" />
 
 
+* 'errorhelloerror,hello'라고 입력하니 error만 걸러지지 않고 쉼표를 포함한 문자열 전체가 대문자 금지어 항목에 출력된다.
+
+<img width="1272" height="653" alt="image" src="https://github.com/user-attachments/assets/051f5e08-877e-4661-9356-bd31941caeb3" />
 
 
+* 그 뒤에 다시 'error'를 입력하면 금지어 항목에 출력 되는 결과가 다시 'ERROR'로 바뀐다.
+    * 금지어를 새로 입력할 때만 금지어 항목의 출력 결과가 바뀌는 것으로 보인다.
+
+<img width="1272" height="575" alt="image" src="https://github.com/user-attachments/assets/e0d836ec-9974-4b9e-848c-b66093528176" />
 
 
+* 여담으로 한글로 문장을 입력해 보니까 물음표를 포함한 문자열 전체가 대문자 항목에 그대로 출력 되었다.
 
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="1273" height="641" alt="image" src="https://github.com/user-attachments/assets/8476c128-e3b8-4914-940f-5b36cd8e4142" />
 
 
 

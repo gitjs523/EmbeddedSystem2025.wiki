@@ -188,6 +188,10 @@ return msg;
 
 <img width="1169" height="902" alt="image" src="https://github.com/user-attachments/assets/2a25ae10-2800-4182-ac01-8ff82bfffea1" />
 
+7. 대시보드에서 버튼을 클릭하여 `LED ON` 텍스트가 나타나는 것을 확인
+
+<img width="1163" height="902" alt="image" src="https://github.com/user-attachments/assets/3b866117-6e8d-42a6-9e82-4d6755ec742a" />
+
 
 
 

@@ -152,10 +152,41 @@ return msg;
 
 
 
-
 ### 3. 대시보드 (Dashboard) 예제: 버튼으로 LED 상태 시뮬레이션
 
+1. button 노드 - change 노드 - ui_text 노드를 연결하여 플로우 구성
 
+<img width="772" height="173" alt="image" src="https://github.com/user-attachments/assets/6e597613-05c9-48d5-8dc2-8940f831b7ed" />
+
+2. change 노드 설정에서 msg.payload의 값에 'LED ON'을 입력
+
+<img width="561" height="795" alt="image" src="https://github.com/user-attachments/assets/8cc6e904-b0d7-4f46-a90d-096b72762a5d" />
+
+3. ui_text 노드의 설정에 들어가서 그룹과 탭 만들고 라벨에 이름 입력
+    * 그룹 이름: [LED] Status
+    * 탭 이름: LED
+    * 라벨: LED Status
+
+<img width="556" height="791" alt="image" src="https://github.com/user-attachments/assets/c6fa3c1e-4861-486e-b440-651c210b8745" />
+
+<img width="557" height="797" alt="image" src="https://github.com/user-attachments/assets/5109f5b2-660f-4632-a409-ff402a607533" />
+
+<img width="556" height="799" alt="image" src="https://github.com/user-attachments/assets/5217a63a-0d38-4e37-9f7c-31543d744e5e" />
+
+<img width="568" height="795" alt="image" src="https://github.com/user-attachments/assets/96acd26a-d2c3-45cb-9953-a6ecc94a82a4" />
+
+4. button 노드도 설정에서 change 노드와 같은 그룹과 탭 지정
+
+<img width="565" height="800" alt="image" src="https://github.com/user-attachments/assets/336880c0-d274-40b4-9254-4541519bd2e9" />
+
+5. 완성된 플로우 배포
+
+<img width="760" height="141" alt="image" src="https://github.com/user-attachments/assets/bd399aa3-b7e7-4c46-9d99-96e5d9545104" />
+
+6. 웹 브라우저에서 주소를 입력하여 대시보드 확인
+    * 대시보드 주소: ` http://[라즈베리파이의_IP_주소]:1880/ui `
+
+<img width="1169" height="902" alt="image" src="https://github.com/user-attachments/assets/2a25ae10-2800-4182-ac01-8ff82bfffea1" />
 
 
 

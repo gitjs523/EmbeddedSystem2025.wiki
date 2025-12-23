@@ -199,7 +199,7 @@ return msg;
 ## 과제 1: 웹 API를 활용한 실시간 날씨 정보 표시기
 * 도시 이름을 입력하면 Node-RED가 외부 날씨 API에서 데이터를 가져와 가공하여 대시 보드에 현재 날씨 상태(온도, 습도)를 출력하는 과제.
 * OpenWeatherMap에 회원 가입하여 나의 api key를 받아 와야 함.
-* 사용 노드: inject 노드, ui_text 노드(또는 ui_template 노드), http request 노드, function 노드
+* 사용 노드: inject 노드(테스트용), ui_text 노드(또는 ui_template 노드), http request 노드, function 노드
 * 날씨는 서울 날씨로 정함.
 
 1. OpenWeatherMap 회원 가입한 후 홈페이지에서 'My API Keys'에 들어가 나의 api key를 받기
@@ -377,6 +377,51 @@ https://github.com/user-attachments/assets/aaafd203-98a3-4868-8401-8d183747dd99
 
 * 대시보드 입력 필드에 문장을 입력하면 Node-RED가 해당 문장을 모두 대문자로 변환하고 특정 금지어(예: "error")가 포함되어 있는지 필터링하여 그 결과와 함께 출력하는 과제
 * 이 과제를 통해 함수 노드를 이용한 데이터 가공 및 스위치 노드를 이용한 조건 분기 연습
+* 사용 노드: ui_text input 노드(문장 입력), function 노드(대문자 변환), switch 노드(필터링), debug 노드, ui_text 노드(결과 출력)
+
+1. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

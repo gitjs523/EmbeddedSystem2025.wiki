@@ -95,8 +95,10 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 
 
 # 3. Node-RED 기본 실습과 실습 과제
-## 기본 실습 
-### 1. Hello World 출력
+
+## Node-RED 연습 및 예제
+
+### 1. 기본 실습: Hello World 출력 (Debug Node 활용)
 
 * 본 실습에 들어가기에 앞서 진행하는 기본 연습
 
@@ -127,7 +129,7 @@ Node-RED는 IBM에서 개발한 로우 코드(Low-Code) 프로그래밍 환경�
 
 
 
-### 2. 함수 노드 활용하여 간단한 데이터 처리
+### 2. 함수 노드 활용: 간단한 데이터 처리
 
 1. 팔레트에서 inject 노드 - function 노드 - debug 노드 연결
 
@@ -147,6 +149,13 @@ return msg;
 3. 배포 및 확인
 
 <img width="1515" height="748" alt="image" src="https://github.com/user-attachments/assets/421a858c-9407-41b8-b58c-3f1308b2257e" />
+
+
+
+
+### 3. 대시보드 (Dashboard) 예제: 버튼으로 LED 상태 시뮬레이션
+
+
 
 
 
@@ -216,7 +225,7 @@ msg.payload = `현재 ${data.name}의 날씨: ${data.weather[0].description}, �
 return msg;
 ```
 
-7. text 노드 설정
+7. '날씨 정보' 노드(text 노드) 설정
 
     * 'Value format'을 '{{msg.payload}}'로 설정
 

@@ -231,9 +231,11 @@ return msg;
 
 ### 실습 결과
 
-* 우선 플로우에서 
+* 우선 플로우에서 inject 노드의 버튼을 누르면 USB 카메라가 이미지를 촬영하여 플로우에서 출력해준다. 
 
 <img width="1035" height="436" alt="image" src="https://github.com/user-attachments/assets/631b6631-7971-45fb-aa0a-890ce17c5f0a" />
 
+* 주소를 입력하여 대시보드에 접속한다.
+    * 대시보드 주소: `http://[라즈베리파이의_IP_주소]:1880/ui`
 
 

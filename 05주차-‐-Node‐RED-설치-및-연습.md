@@ -276,7 +276,7 @@ return msg;
 
 9. 구글 주소 창에 ['http://<본인의 라즈베리파이 ip>:1880/ui']를 입력하여 웹사이트에 들어가 날씨 정보 확인
 
-### 실행 결과
+### 실습 결과
 
 <img width="1261" height="902" alt="image" src="https://github.com/user-attachments/assets/cc4da3f5-5a1a-471b-a5d7-08ce7d5bcf51" />
 
@@ -358,7 +358,7 @@ return msg;
   
     <img width="1164" height="892" alt="image" src="https://github.com/user-attachments/assets/a4ffbd23-07ba-4cf0-8115-b65d339aec25" />
 
-### 실행 결과
+### 실습 결과
 * 타이머 작동 영상
 
 https://github.com/user-attachments/assets/aaafd203-98a3-4868-8401-8d183747dd99
@@ -443,7 +443,7 @@ return msg;
 <img width="1352" height="772" alt="image" src="https://github.com/user-attachments/assets/8ed58982-2c06-4341-a3fd-3516f35410c6" />
 
 
-### 실행 결과
+### 실습 결과
 
 * 'error'을 입력하면 금지어 항목에 'ERROR'가 출력 된다.
 

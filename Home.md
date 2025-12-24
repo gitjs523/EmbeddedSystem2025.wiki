@@ -1,1 +1,1 @@
-Welcome to the EmbeddedSystem2025 wiki!
+*  임베디드 시스템 과목의 위키입니다.

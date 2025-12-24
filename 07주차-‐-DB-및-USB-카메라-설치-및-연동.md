@@ -197,8 +197,7 @@ return msg;
 <img width="1071" height="288" alt="image" src="https://github.com/user-attachments/assets/ce4cd165-64a4-41fa-9f92-ff17e7a3d023" />
 
 
-
-2. inject 노드는 설정
+2. inject 노드 설정
     * 기본 설정 수정 불필요
 
 <img width="641" height="824" alt="image" src="https://github.com/user-attachments/assets/6fca5835-a8c0-41a8-885a-00c28a3c0c2d" />
@@ -231,6 +230,8 @@ return msg;
 8. 플로우 배포 후 inject 노드 버튼 눌러 이미지 촬영
 
 ### 실습 결과
+
+* 우선 플로우에서 
 
 <img width="1035" height="436" alt="image" src="https://github.com/user-attachments/assets/631b6631-7971-45fb-aa0a-890ce17c5f0a" />
 

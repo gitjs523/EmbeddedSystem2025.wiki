@@ -219,8 +219,20 @@ return msg;
 
 6. ui_template 노드(청록색 노드) 설정
     * `<div ng-bind-html="msg.payload"></div>`는 기본적으로 입력되어 있음.
+    * 노드에 그룹과 탭을 지정
+    * 그룹 이름: [USB Camera] 이미지 촬영
+    * 탭 이름: USB Camera
 
 <img width="561" height="831" alt="image" src="https://github.com/user-attachments/assets/996e0413-b240-4464-ba31-1f33c2515dbb" />
+
+<img width="561" height="805" alt="image" src="https://github.com/user-attachments/assets/0f8788e6-1458-4af0-a738-2d9e3699512c" />
+
+<img width="560" height="805" alt="image" src="https://github.com/user-attachments/assets/1363ae45-3fac-4103-8dfe-00778c4baaab" />
+
+
+
+
+
 
 7. image preview노드(image 노드) 설정
     * 기본 설정 수정 불필요
@@ -237,5 +249,33 @@ return msg;
 
 * 주소를 입력하여 대시보드에 접속한다.
     * 대시보드 주소: `http://[라즈베리파이의_IP_주소]:1880/ui`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 

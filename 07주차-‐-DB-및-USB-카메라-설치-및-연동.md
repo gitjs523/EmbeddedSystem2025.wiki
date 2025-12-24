@@ -247,8 +247,7 @@ return msg;
     * 대시보드 주소: `http://[라즈베리파이의_IP_주소]:1880/ui`
     * 대시보드에도 이미지가 업로드 되어 있다. 
 
-<img width="1761" height="925" alt="image" src="https://github.com/user-attachments/assets/d663512a-ac5c-4a51-afcf-c8f966ba8c5e" />
-
+<img width="1279" height="773" alt="image" src="https://github.com/user-attachments/assets/d9fe835a-91f4-4493-bdf6-ba4acd25f503" />
 
 
 

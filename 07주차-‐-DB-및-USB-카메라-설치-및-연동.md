@@ -229,15 +229,11 @@ return msg;
 
 <img width="560" height="805" alt="image" src="https://github.com/user-attachments/assets/1363ae45-3fac-4103-8dfe-00778c4baaab" />
 
-
-
-
-
-
 7. image preview노드(image 노드) 설정
     * 기본 설정 수정 불필요
 
-<img width="557" height="437" alt="image" src="https://github.com/user-attachments/assets/7855bdac-9707-4ff7-8829-656f2b550d84" />
+<img width="559" height="808" alt="image" src="https://github.com/user-attachments/assets/0934d2e4-b05f-41f1-8daf-539c28b73f6e" />
+
 
 8. 플로우 배포 후 inject 노드 버튼 눌러 이미지 촬영
 
@@ -245,13 +241,13 @@ return msg;
 
 * 우선 플로우에서 inject 노드의 버튼을 누르면 USB 카메라가 이미지를 촬영하여 플로우에서 출력해준다. 
 
-<img width="1035" height="436" alt="image" src="https://github.com/user-attachments/assets/631b6631-7971-45fb-aa0a-890ce17c5f0a" />
+<img width="1082" height="673" alt="image" src="https://github.com/user-attachments/assets/a79e176a-e565-4ad4-9b36-2b4dbe2c46b2" />
 
-* 주소를 입력하여 대시보드에 접속한다.
+* 주소를 입력하여 대시보드에 접속하여 배포가 잘 되었는지 확인한다.
     * 대시보드 주소: `http://[라즈베리파이의_IP_주소]:1880/ui`
+    * 대시보드에도 이미지가 업로드 되어 있다. 
 
-
-
+<img width="1761" height="925" alt="image" src="https://github.com/user-attachments/assets/d663512a-ac5c-4a51-afcf-c8f966ba8c5e" />
 
 
 
